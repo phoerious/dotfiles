@@ -198,9 +198,9 @@ let g:ycm_warning_symbol='--'
 let g:snipMate = { 'snippet_version' : 1 }
 
 " Syntastic config
-set statusline+=%#warningmsg#
-set statusline+=%{SyntasticStatuslineFlag()}
-set statusline+=%*
+"set statusline+=%#warningmsg#
+"set statusline+=%{SyntasticStatuslineFlag()}
+"set statusline+=%*
 let g:syntastic_python_python_exec='python3'
 let g:Tex_AutoFolding=0
 let g:syntastic_always_populate_loc_list = 1
